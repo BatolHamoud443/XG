@@ -1,0 +1,7 @@
+numpy==2.0.2
+fastapi==0.118.0
+uvicorn==0.37.0
+pandas
+scikit-learn
+xgboost==2.1.4
+joblib
